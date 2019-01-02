@@ -1,9 +1,5 @@
-ConfluenceRESTClient module needs settings file on start containing:
-* Full path to certificate .pfx file 
+Create new Settings File containing string properties named:
 
-(If testing on my Confluence instance ask me for providing .pfx file)
-
-(How to create .pfx file from certificate and private key files: [.KEY + .CRT to .PFX](https://stackoverflow.com/questions/6307886/how-to-create-pfx-file-from-certificate-and-private-key))
-* Certificate secret 
-* Consumer key - same as entered on Confluence links link creation
-* Consumer secret - RSA encrypted private key
+* CertificateSecret : _your certificate secret password used for creation_
+* ConsumerKey : _same as entered on Confluence/Jira application links creation_
+* ConsumerSecret - _RSA encrypted private key_
